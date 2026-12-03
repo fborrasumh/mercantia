@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "MercantIA"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Espigares Huete"
+    given-names: "José Carlos"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Pérez Pomares"
+    given-names: "Carlos"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Pomares Caballero"
+    given-names: "Mario Alberto"
+    affiliation: "Universidad Miguel Hernández de Elche"
+version: "1.0.0"
+date-released: "2026-12-03"
+url: "https://fborrasumh.github.io/mercantia/"
+repository-code: "https://github.com/fborrasumh/mercantia"
+license: MIT
