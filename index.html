@@ -606,9 +606,8 @@ kbd{font:600 11px var(--mono);border:1px solid rgba(255,255,255,.5);border-radiu
 
 <!-- 8 · PROFESORADO (sección) -->
 <section class="screen" data-step="8">
-  <header class="sh" style="--c:#2E4B6B"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><h2 data-i18n="Profesorado">Profesorado</h2><p class="sh-lede" data-i18n="s.prof.lede">Alineación con la guía, avisos de actualización, exportación del banco a Moodle y analítica de los ficheros anónimos que entregue el alumnado.</p></div></header>
+  <header class="sh" style="--c:#2E4B6B"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><h2 data-i18n="Profesorado">Profesorado</h2><p class="sh-lede" data-i18n="s.prof.lede">Alineación con la guía, exportación del banco a Moodle y analítica de los ficheros anónimos que entregue el alumnado.</p></div></header>
   <div class="card" id="profMatriz"></div>
-  <div class="card" id="profAvisos"></div>
   <div class="card"><h3 data-i18n="Banco de preguntas">Banco de preguntas</h3><p class="help" id="profBanco"></p><div class="actions"><button class="btn btn-ghost btn-sm" id="btnGift" type="button">Moodle GIFT</button><button class="btn btn-ghost btn-sm" id="btnXml" type="button">Moodle XML</button><button class="btn btn-word btn-sm" id="btnBancoWord" type="button"><svg class="i"><use href="#i-doc"/></svg>Word</button></div></div>
   <div class="card"><h3 data-i18n="Analítica de ítems">Analítica de ítems</h3><p class="help" data-i18n="s.analitica">Carga los ficheros anónimos que te haya entregado el alumnado. Se procesan en este navegador; no se sube nada. La app propone revisar ítems; decides tú.</p><div class="actions"><label class="btn btn-ghost btn-sm mx-file"><svg class="i"><use href="#i-upload"/></svg><span data-i18n="Cargar ficheros anónimos">Cargar ficheros anónimos</span><input type="file" id="fileAnal" accept=".json,application/json" multiple hidden></label></div><div id="profAnal"></div></div>
 </section>
@@ -1536,8 +1535,6 @@ const I18N = {
     "Ítems": "Items",
     "Propuesta de redacción medible": "Proposed measurable wording",
     "Evaluación en la guía (pág. 14): examen final oral o escrito, con tres partes que ponderan igual. La app ofrece práctica y retroalimentación formativa; no califica.": "Assessment in the guide (p. 14): final oral or written exam, with three equally weighted parts. The app offers practice and formative feedback; it does not grade.",
-    "Avisos de la revisión de la guía": "Notes from the review of the guide",
-    "Detectados al construir la app. Cada uno indica su página; decide el profesorado.": "Found while building the app. Each one gives its page; the teaching staff decide.",
     "{0} preguntas de opción múltiple en 11 temas, {1} casos de clasificación, {2} preguntas teóricas y {3} casos prácticos para el simulador. Estado: {4}. Revisión normativa: {5}.": "{0} multiple-choice questions in 11 topics, {1} classification cases, {2} theory questions and {3} practical cases for the simulator. Status: {4}. Legal review: {5}.",
     "Banco de preguntas": "Question bank",
     "Generado con {0}.": "Generated with {0}.",
@@ -1601,7 +1598,7 @@ const I18N = {
     "s.glos.lede": "Technical language counts in the exam. Look up terms or test your memory with the cards.",
     "Consultar": "Look up",
     "Tarjetas": "Cards",
-    "s.prof.lede": "Alignment with the guide, update notes, export of the bank to Moodle and analytics of the anonymous files handed in by students.",
+    "s.prof.lede": "Alignment with the guide, export of the bank to Moodle and analytics of the anonymous files handed in by students.",
     "Analítica de ítems": "Item analytics",
     "s.analitica": "Load the anonymous files students have handed you. They are processed in this browser; nothing is uploaded. The app suggests items to review; you decide.",
     "Cargar ficheros anónimos": "Load anonymous files",
@@ -1826,8 +1823,6 @@ const I18N = {
     "Ítems": "Itens",
     "Propuesta de redacción medible": "Proposta de redação mensurável",
     "Evaluación en la guía (pág. 14): examen final oral o escrito, con tres partes que ponderan igual. La app ofrece práctica y retroalimentación formativa; no califica.": "Avaliação no guia (p. 14): exame final oral ou escrito, com três partes de igual peso. A app oferece prática e feedback formativo; não classifica.",
-    "Avisos de la revisión de la guía": "Avisos da revisão do guia",
-    "Detectados al construir la app. Cada uno indica su página; decide el profesorado.": "Detetados ao construir a app. Cada um indica a sua página; decidem os docentes.",
     "{0} preguntas de opción múltiple en 11 temas, {1} casos de clasificación, {2} preguntas teóricas y {3} casos prácticos para el simulador. Estado: {4}. Revisión normativa: {5}.": "{0} perguntas de escolha múltipla em 11 temas, {1} casos de classificação, {2} perguntas teóricas e {3} casos práticos para o simulador. Estado: {4}. Revisão normativa: {5}.",
     "Banco de preguntas": "Banco de perguntas",
     "Generado con {0}.": "Gerado com {0}.",
@@ -1891,7 +1886,7 @@ const I18N = {
     "s.glos.lede": "A linguagem técnica conta no exame. Consulte os termos ou teste a memória com os cartões.",
     "Consultar": "Consultar",
     "Tarjetas": "Cartões",
-    "s.prof.lede": "Alinhamento com o guia, avisos de atualização, exportação do banco para o Moodle e análise dos ficheiros anónimos entregues pelos estudantes.",
+    "s.prof.lede": "Alinhamento com o guia, exportação do banco para o Moodle e análise dos ficheiros anónimos entregues pelos estudantes.",
     "Analítica de ítems": "Análise de itens",
     "s.analitica": "Carregue os ficheiros anónimos que os estudantes lhe entregaram. São processados neste navegador; nada é enviado. A app propõe itens a rever; decide o docente.",
     "Cargar ficheros anónimos": "Carregar ficheiros anónimos",
@@ -2261,17 +2256,6 @@ const EVALUACION = {
   oral: {partes: ['Pregunta de perfil práctico', 'Pregunta teórica 1', 'Pregunta teórica 2'], peso: 'Las tres preguntas puntúan por igual', regla: 'Hay que responder con suficiencia a la totalidad de las preguntas. Una respuesta en blanco, o equivalente, impide superar la asignatura.'},
   criterio: 'Será fundamental una expresión oral y escrita adecuada a los estudios superiores que se cursan. Deberá acreditarse la adquisición del lenguaje técnico jurídico propio de la materia.'
 };
-/* Hallazgos de la revisión de la guía que el profesorado puede querer atender (cada uno con su página) */
-const AVISOS_GUIA = [
-  ['pág. 5', 'Se cita la «Comisión Nacional de la Competencia»; desde la Ley 3/2013 sus funciones las ejerce la CNMC (la propia guía enlaza a la CNMC en la pág. 13).'],
-  ['pág. 10', 'Se mantienen el «convenio anticipado» y la «junta de acreedores», suprimidos por la Ley 16/2022.'],
-  ['pág. 10', 'Se mantiene el «plan de liquidación», que la Ley 16/2022 sustituyó por reglas especiales fijadas por el juez y reglas legales supletorias.'],
-  ['págs. 7-8', 'Se cita «La Ley Concursal de 9 de julio de 2003 y sus reformas»; la norma vigente es el TRLC (RDLeg 1/2020) reformado por la Ley 16/2022.'],
-  ['pág. 11', 'Los objetivos 03, 04 y 05 no tienen unidad asociada en la tabla de asociación objetivos-unidades.'],
-  ['págs. 11-12', 'El cronograma no asigna unidades a las semanas.'],
-  ['págs. 12-13', 'La bibliografía básica es de 2012-2019, anterior a la reforma concursal de 2022.'],
-  ['pág. 14', 'La evaluación es solo un examen final; no hay evaluación continua ni retroalimentación previa a la nota, aunque la metodología declara aprendizaje basado en problemas y estudio de casos.']
-];
 
 /* ══ Lógica pura de MercantIA (sin DOM): modelo de dominio, ruta adaptativa, repaso espaciado, reparto concursal,
    cobertura de conceptos, filtros de la IA, exportaciones y analítica de ítems. Se prueba en Node con vm. ══ */
@@ -2841,7 +2825,6 @@ function pintaProf() {
   const guiaU = {RA1: 'U1, U2', RA2: 'U3', RA3: t('ninguna (pág. 11)'), RA4: t('ninguna (pág. 11)'), RA5: t('ninguna (pág. 11)')};
   $('profMatriz').innerHTML = `<h3>${esc(t('Alineación: resultados de aprendizaje, actividades y evaluación'))}</h3><div class="table-wrap"><table><thead><tr><th>RA</th><th>${esc(t('Unidades en la guía'))}</th><th>${esc(t('Actividades en la app'))}</th><th>${esc(t('Ítems'))}</th><th>${esc(t('Propuesta de redacción medible'))}</th></tr></thead><tbody>${RA.map(r => `<tr><td><b>${r.id}</b><br><small>${esc(r.corto)}</small></td><td>${esc(guiaU[r.id])}</td><td>${esc(act[r.id])}</td><td class="mx-num">${ITEMS.filter(i => i.ra === r.id || (r.id === 'RA1' && ['T1', 'T2', 'T3', 'T4'].includes(i.tema)) || (r.id === 'RA2' && !['T1', 'T2', 'T3', 'T4'].includes(i.tema))).length}</td><td><small>${esc(RA_MEDIBLE[r.id])}</small></td></tr>`).join('')}</tbody></table></div>
     <p class="help">${esc(t('Evaluación en la guía (pág. 14): examen final oral o escrito, con tres partes que ponderan igual. La app ofrece práctica y retroalimentación formativa; no califica.'))}</p>`;
-  $('profAvisos').innerHTML = `<h3>${esc(t('Avisos de la revisión de la guía'))}</h3><p class="help">${esc(t('Detectados al construir la app. Cada uno indica su página; decide el profesorado.'))}</p><ul class="mx-avisos">${AVISOS_GUIA.map(a => `<li><span class="fa-chip">${esc(a[0])}</span> ${esc(a[1])}</li>`).join('')}</ul>`;
   $('profBanco').textContent = t('{0} preguntas de opción múltiple en 11 temas, {1} casos de clasificación, {2} preguntas teóricas y {3} casos prácticos para el simulador. Estado: {4}. Revisión normativa: {5}.', ITEMS.length, CLASIF.reduce((s, c) => s + c.casos.length, 0), TEORIA.length, CASOS.length, CURSO.estadoBanco, CURSO.revision);
 }
 $('btnGift').onclick = () => dl('mercantia-banco.gift.txt', bancoGIFT(), 'text/plain;charset=utf-8');

@@ -19,7 +19,7 @@ Sistema de práctica de la asignatura **1427 Derecho del Mercado y Concursal** (
 - **Simulador de examen** escrito u oral, con la estructura de la guía (pág. 14): un caso y dos preguntas teóricas. El código detecta las respuestas en blanco, cuenta los conceptos clave tratados y los términos técnicos usados. Con clave de IA, el estudiante puede pedir un comentario formativo: las citas de la IA se verifican contra la respuesta y las frases con notas se eliminan.
 - **Progreso** por resultado de aprendizaje (RA1-RA5) y por tema, con actividad de 14 días, copia de seguridad, CSV y exportación anónima voluntaria.
 - **Glosario** de 41 términos con tarjetas (RA4).
-- **Panel del profesorado**: matriz de alineación RA-actividades-evaluación, avisos de la revisión de la guía (con su página), exportación del banco a Moodle (GIFT y XML) y Word, y analítica de ítems (dificultad, discriminación y distractores) a partir de los ficheros anónimos.
+- **Panel del profesorado**: matriz de alineación RA-actividades-evaluación, exportación del banco a Moodle (GIFT y XML) y Word, y analítica de ítems (dificultad, discriminación y distractores) a partir de los ficheros anónimos.
 
 El ejemplo («Ver un ejemplo») funciona sin clave de IA y sin red.
 
