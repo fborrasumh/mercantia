@@ -64,7 +64,7 @@ Los cuatro autores han dado su conformidad para publicar bajo la licencia MIT. L
 
 ## Cómo citar
 
-Borrás Rocher, F., Espigares Huete, J. C., Pérez Pomares, C. y Pomares Caballero, M. A. (2026). *MercantIA* (v1.0.0) [Software]. https://doi.org/10.5281/zenodo.24801113
+Borrás Rocher, F., Espigares Huete, J. C., Pérez Pomares, C. y Pomares Caballero, M. A. (2026). *MercantIA* (v1.0.1) [Software]. https://doi.org/10.5281/zenodo.24801113
 
 ## Licencia
 
