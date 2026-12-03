@@ -21,3 +21,8 @@ date-released: "2026-12-03"
 url: "https://fborrasumh.github.io/mercantia/"
 repository-code: "https://github.com/fborrasumh/mercantia"
 license: MIT
+doi: "10.5281/zenodo.24801113"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24801113"
+    description: "DOI de concepto (todas las versiones)"

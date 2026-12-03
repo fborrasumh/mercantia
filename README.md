@@ -1,5 +1,7 @@
 # MercantIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24801113.svg)](https://doi.org/10.5281/zenodo.24801113)
+
 Aprende Derecho del Mercado y Concursal practicando: ruta adaptativa, expediente concursal y simulador de examen. Aplicación web de un solo fichero.
 
 **Usar la app:** https://fborrasumh.github.io/mercantia/
@@ -62,7 +64,7 @@ Los cuatro autores han dado su conformidad para publicar bajo la licencia MIT. L
 
 ## Cómo citar
 
-Borrás Rocher, F., Espigares Huete, J. C., Pérez Pomares, C. y Pomares Caballero, M. A. (2026). *MercantIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F., Espigares Huete, J. C., Pérez Pomares, C. y Pomares Caballero, M. A. (2026). *MercantIA* (v1.0.0) [Software]. https://doi.org/10.5281/zenodo.24801113
 
 ## Licencia
 
